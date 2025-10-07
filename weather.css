@@ -1,0 +1,16 @@
+body{
+    font-family:'Poppins',sans-serif;
+}
+.weather-app{
+    background:linear-gradient(135deg,#c37f13,#2132b0);
+    color:rgb(255, 0, 212);
+
+}
+.weather-card{
+    font-size:1.2rem;
+    margin-top:15px;
+
+}
+.weather-card p {
+    margin: 5px 0;
+}
